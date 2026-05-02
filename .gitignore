@@ -1,0 +1,16 @@
+.env
+.python-version
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.DS_Store
+
+# Data (no subir apuntes/privado)
+data/*
+!data/raw/
+!data/raw/.gitkeep
+Data/
+
+# Logs
+*.log
